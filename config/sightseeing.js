@@ -253,7 +253,7 @@ window.TRIP_DATA.sightseeing = {
         {
           "id": "ramleela",
           "title": "ラムリーラ・マイダン",
-          "description": "自由行動候補。遊園地・催事の開催有無は未確認。",
+          "description": "バプ・バザール近くの多目的広場。ナヴラートリの時期には、ラーマーヤナを題材にした野外劇「ラームリーラー」が上演されます。",
           "website": "https://www.ena.travel/travel/jaipur/",
           "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "Ramleela Maidan, Jaipur",
@@ -264,8 +264,7 @@ window.TRIP_DATA.sightseeing = {
               "author": "Ankit Gupta",
               "source": "https://commons.wikimedia.org/wiki/File:Ramlila_Dasratha.jpg",
               "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-              "credit": "CC BY-SA 3.0",
-              "note": "参考写真：2012年のニューデリーでの上演風景。ジャイプールの現地写真ではありません。"
+              "credit": "CC BY-SA 3.0"
             }
           ]
         }
