@@ -11,8 +11,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "ganges",
           "title": "ガンジス川・ガート",
           "description": "バラナシの祈りと暮らしが息づく川辺。舟から街並みを眺め、夕方は祈りの儀式を見学する。",
-          "website": "https://kashi.gov.in/listing-details/dashashwamedh-ghat",
-          "websiteLabel": "観光案内を見る",
+          "website": "https://skyticket.jp/guide/69039/",
+          "websiteLabel": "バラナシ観光ガイド（日本語）",
           "mapQuery": "Dashashwamedh Ghat, Varanasi",
           "images": [
             {
@@ -29,8 +29,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "india-gate",
           "title": "インド門",
           "description": "ニューデリーを象徴する戦没者追悼の門。",
-          "website": "https://www.delhitourism.gov.in/tourist_place/india_gate.html",
-          "websiteLabel": "観光案内を見る",
+          "website": "https://skyticket.jp/guide/101481/",
+          "websiteLabel": "デリー観光ガイド（日本語）",
           "mapQuery": "India Gate, New Delhi",
           "images": [
             {
@@ -47,8 +47,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "red-fort",
           "title": "レッドフォート",
           "description": "ムガル帝国の歴史を伝える赤砂岩の城塞。",
-          "website": "https://whc.unesco.org/en/list/231",
-          "websiteLabel": "UNESCOの案内を見る",
+          "website": "https://skyticket.jp/guide/100361/",
+          "websiteLabel": "レッドフォート観光ガイド",
           "mapQuery": "Red Fort, Delhi",
           "images": [
             {
@@ -65,8 +65,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "humayun",
           "title": "フマユーン廟",
           "description": "庭園と壮麗なドームが特徴のムガル建築。",
-          "website": "https://whc.unesco.org/en/list/232",
-          "websiteLabel": "UNESCOの案内を見る",
+          "website": "https://skyticket.jp/guide/100402/",
+          "websiteLabel": "フマユーン廟観光ガイド",
           "mapQuery": "Humayun's Tomb, Delhi",
           "images": [
             {
@@ -83,8 +83,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "amber",
           "title": "アンベール城",
           "description": "丘の上に広がるラージプート王家の城塞と宮殿。",
-          "website": "https://www.tourism.rajasthan.gov.in/jaipur.html",
-          "websiteLabel": "観光案内を見る",
+          "website": "https://www.ena.travel/travel/jaipur/",
+          "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "Amber Fort, Jaipur",
           "images": [
             {
@@ -101,8 +101,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "hawa",
           "title": "ハワー・マハル",
           "description": "繊細な窓が並ぶピンク色の風の宮殿。",
-          "website": "https://www.tourism.rajasthan.gov.in/hawa-mahal.html",
-          "websiteLabel": "観光案内を見る",
+          "website": "https://www.ena.travel/travel/jaipur/",
+          "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "Hawa Mahal, Jaipur",
           "images": [
             {
@@ -119,8 +119,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "jantar",
           "title": "ジャンタル・マンタル",
           "description": "巨大な観測装置が並ぶ歴史的な天文観測施設。",
-          "website": "https://whc.unesco.org/en/list/1338",
-          "websiteLabel": "UNESCOの案内を見る",
+          "website": "https://www.ena.travel/travel/jaipur/",
+          "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "Jantar Mantar, Jaipur",
           "images": [
             {
@@ -137,8 +137,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "city-palace",
           "title": "シティ・パレス",
           "description": "ジャイプールの王家の文化を伝える宮殿群。",
-          "website": "https://www.tourism.rajasthan.gov.in/city-palace.html",
-          "websiteLabel": "観光案内を見る",
+          "website": "https://www.ena.travel/travel/jaipur/",
+          "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "City Palace, Jaipur",
           "images": [
             {
@@ -155,8 +155,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "taj",
           "title": "タージ・マハル",
           "description": "白大理石で造られたムガル帝国の霊廟。",
-          "website": "https://whc.unesco.org/en/list/252",
-          "websiteLabel": "UNESCOの案内を見る",
+          "website": "https://skyticket.jp/guide/123657/",
+          "websiteLabel": "タージ・マハル観光ガイド",
           "mapQuery": "Taj Mahal, Agra",
           "images": [
             {
@@ -173,8 +173,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "agra-fort",
           "title": "アグラ城",
           "description": "赤砂岩の城壁と宮殿が残るムガル帝国の城塞。",
-          "website": "https://asi.nic.in/pages/WorldHeritageAgraFort",
-          "websiteLabel": "遺跡の公式情報を見る",
+          "website": "https://skyticket.jp/guide/100032/",
+          "websiteLabel": "アグラ観光ガイド（日本語）",
           "mapQuery": "Agra Fort, Agra",
           "images": [
             {
@@ -198,8 +198,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "qutub",
           "title": "クトゥブ・ミナール",
           "description": "歴史的な塔と遺跡群。時間があれば訪問。",
-          "website": "https://whc.unesco.org/en/list/233",
-          "websiteLabel": "UNESCOの案内を見る",
+          "website": "https://www.veltra.com/jp/guide/international/spot-international/33892/",
+          "websiteLabel": "インド観光ガイド（日本語）",
           "mapQuery": "Qutub Minar, Delhi",
           "images": [
             {
@@ -216,8 +216,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "johari",
           "title": "ジョハリバザール",
           "description": "宝飾品や衣料品、お土産を探す自由行動候補。",
-          "website": "https://www.tourism.rajasthan.gov.in/jaipur.html",
-          "websiteLabel": "ジャイプール観光案内",
+          "website": "https://skyticket.jp/guide/101260/",
+          "websiteLabel": "ジャイプール観光スポット27選",
           "mapQuery": "Johari Bazaar, Jaipur",
           "images": [
             {
@@ -235,8 +235,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "mi-road",
           "title": "MIロード",
           "description": "買い物や街歩きの候補。",
-          "website": "https://www.tourism.rajasthan.gov.in/jaipur.html",
-          "websiteLabel": "ジャイプール観光案内",
+          "website": "https://skyticket.jp/guide/101260/",
+          "websiteLabel": "ジャイプール観光スポット27選",
           "mapQuery": "MI Road, Jaipur",
           "images": [
             {
@@ -254,8 +254,8 @@ window.TRIP_DATA.sightseeing = {
           "id": "ramleela",
           "title": "ラムリーラ・マイダン",
           "description": "自由行動候補。遊園地・催事の開催有無は未確認。",
-          "website": "https://www.tourism.rajasthan.gov.in/jaipur.html",
-          "websiteLabel": "ジャイプール観光案内",
+          "website": "https://www.ena.travel/travel/jaipur/",
+          "websiteLabel": "ジャイプール観光ガイド",
           "mapQuery": "Ramleela Maidan, Jaipur",
           "images": [
             {
