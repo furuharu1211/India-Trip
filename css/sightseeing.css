@@ -15,3 +15,6 @@
 .place-description{font-size:var(--body-size);white-space:pre-line;margin:0 0 14px}
 .place-buttons{margin-top:16px}
 @media(max-width:340px){.place-body{padding:14px}}
+
+/* 公式・観光案内リンクのラベルを背景色に埋もれさせない */
+.place-buttons .place-btn.primary{background:var(--accent-dark);border-color:var(--accent-dark);color:var(--on-accent)}
