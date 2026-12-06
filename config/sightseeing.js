@@ -259,9 +259,13 @@ window.TRIP_DATA.sightseeing = {
           "mapQuery": "Ramleela Maidan, Jaipur",
           "images": [
             {
-              "src": "images/sightseeing/ramleela-placeholder.svg",
-              "alt": "会場の写真は確認中",
-              "note": "現地写真未確認・仮イラスト"
+              "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ramlila_Dasratha.jpg",
+              "alt": "ラムリーラーの舞台上演（ニューデリーで撮影された参考写真）",
+              "author": "Ankit Gupta",
+              "source": "https://commons.wikimedia.org/wiki/File:Ramlila_Dasratha.jpg",
+              "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "credit": "CC BY-SA 3.0",
+              "note": "参考写真：2012年のニューデリーでの上演風景。ジャイプールの現地写真ではありません。"
             }
           ]
         }
