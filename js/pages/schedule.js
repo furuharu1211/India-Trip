@@ -70,15 +70,39 @@
       article.append(timeline);days.append(article);
     });
     main.append(days);
+    // Awaji-Tripと同じ「旅のマップ」埋め込み。My Maps のURLがある場合は優先する。
     const map=data.map;
-    if(map?.embedUrl){
-      let url;try{url=new URL(map.embedUrl);}catch{}
-      if(url?.protocol==="https:"&&url.hostname==="www.google.com"&&(/^\/maps\/d\/(?:u\/\d+\/)?embed$/.test(url.pathname)||url.pathname==="/maps/embed")){
+    if(map){
+      let embed=null;
+      if(typeof map.embedUrl==="string"&&map.embedUrl.trim()){
+        let url;
+        try{url=new URL(map.embedUrl);}catch{}
+        if(url?.protocol==="https:"&&url.hostname==="www.google.com"&&
+          (url.pathname==="/maps/embed"||(url.pathname.startsWith("/maps/d/")&&url.pathname.endsWith("/embed")))){
+          embed=url.href;
+        }
+      }else{
+        // Googleマイマップを作る前も、インド全体の地図を表示する。
+        embed="https://maps.google.com/maps?q=India&z=5&output=embed";
+      }
+      if(embed){
         const section=el("section","schedule-map");
         section.append(el("h2","day-title",map.title||"旅のマップ"));
         if(map.description)section.append(el("p","schedule-lead",map.description));
-        const iframe=el("iframe","schedule-map-frame");iframe.src=url.href;iframe.title=map.title||"旅のマップ";iframe.loading="lazy";iframe.referrerPolicy="strict-origin-when-cross-origin";
-        section.append(iframe);main.append(section);
+        const iframe=el("iframe","schedule-map-frame");
+        iframe.src=embed;iframe.title=map.title||"旅のマップ";
+        iframe.loading="lazy";iframe.referrerPolicy="strict-origin-when-cross-origin";
+        iframe.setAttribute("allowfullscreen","");
+        section.append(iframe);
+        if(Array.isArray(map.places)&&map.places.length){
+          const links=el("div","schedule-map-links");
+          map.places.forEach(place=>{
+            if(!place||typeof place.name!=="string"||typeof place.query!=="string"||!place.query.trim())return;
+            links.append(externalLink(el,place.name+"の地図を見る","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(place.query)));
+          });
+          if(links.childElementCount)section.append(links);
+        }
+        main.append(section);
       }
     }
   }

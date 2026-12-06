@@ -327,7 +327,13 @@ window.TRIP_DATA.schedule = {
   ],
   "map": {
     "title": "旅のマップ",
-    "description": "今回巡るスポット",
-    "embedUrl": ""
+    "description": "デリー・バラナシ・ジャイプール・アグラの位置を確認できます。各都市のボタンからGoogle Mapsを開けます。",
+    "embedUrl": "",
+    "places": [
+      { "name": "デリー", "query": "New Delhi India" },
+      { "name": "バラナシ", "query": "Varanasi India" },
+      { "name": "ジャイプール", "query": "Jaipur India" },
+      { "name": "アグラ", "query": "Agra India" }
+    ]
   }
 };

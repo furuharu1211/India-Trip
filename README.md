@@ -104,7 +104,7 @@ GitHub側で編集した場合はローカルで `git pull origin main` を実�
 ## 旅のしおり
 config/schedule.js の days 配列に日ごとの予定を記述します。日数は配列の要素数で決まるため、trip.js の終了日と合わせて編集してください。date を省略すると開始日から自動計算します。items は記載順に表示されます。
 各予定には time、title、description、endTime、transport、notes（文字列配列）、image、imageAlt、mapQuery、detail（page、label、anchor）を設定できます。title 以外は任意です。mapQuery に施設名・住所を入力すると地図リンクが表示されます。detail は有効なサイト内ページのみリンクします。
-map.embedUrl に公開可能な Google マイマップの HTTPS 埋め込みURLを指定すると、ページ下部に表示します。空なら非表示です。
+India-Tripでは「旅のしおり」の下部にインド全体の地図と主要4都市への地図リンクを表示します。Awaji-Tripと同じようにGoogle マイマップで作った旅行専用マップを表示するには、config/schedule.js の map.embedUrl に「この地図を埋め込む」で取得した https://www.google.com/maps/d/.../embed?mid=... のURLを指定してください。空欄の間はインド全体の地図が表示されます。map.places は都市別リンクです。
 
 ## 観光地
 config/sightseeing.js の groups 配列に分類を、各 groups の spots 配列に観光スポットを記述します。空の分類は非表示です。
