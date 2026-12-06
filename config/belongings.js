@@ -2,7 +2,6 @@ window.TRIP_DATA = window.TRIP_DATA || {};
 window.TRIP_DATA.belongings = [
   {
     "id": "must",
-    "eyebrow": "MUST",
     "title": "必須",
     "items": [
       "パスポート",
@@ -17,7 +16,6 @@ window.TRIP_DATA.belongings = [
   },
   {
     "id": "useful",
-    "eyebrow": "USEFUL",
     "title": "あると便利",
     "items": [
       "モバイルバッテリー（航空会社の持込条件を確認）",
@@ -28,15 +26,6 @@ window.TRIP_DATA.belongings = [
       "薄手の上着・ストール",
       "耳栓・アイマスク",
       "ティッシュ・予備の袋"
-    ]
-  },
-  {
-    "id": "shared",
-    "eyebrow": "SHARED",
-    "title": "担当者・共有の持ち物",
-    "items": [
-      "共有旅程・緊急連絡先（非公開で管理）",
-      "共同利用する救急用品（担当未定）"
     ]
   }
 ];
