@@ -62,7 +62,7 @@
         const query=typeof spot.mapQuery==="string"?spot.mapQuery.trim():"";
         const google=safeUrl(spot.googleMaps)||(query?"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query):null);
         const apple=safeUrl(spot.appleMaps)||(query?"https://maps.apple.com/?q="+encodeURIComponent(query):null);
-        [[safeUrl(spot.website),spot.websiteLabel||"公式サイトを見る",true],[google,"Google Mapsを見る",false],[apple,"Apple Mapsを見る",false]].forEach(([url,label,primary])=>{
+        [[safeUrl(spot.website),"観光地のサイトを訪れる",true],[google,"Google Mapsを見る",false],[apple,"Apple Mapsを見る",false]].forEach(([url,label,primary])=>{
           if(!url)return;
           const a=el("a","place-btn"+(primary?" primary":""),label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";buttons.append(a);
         });
