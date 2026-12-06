@@ -22,6 +22,7 @@ window.TRIP_CONFIG = {
     "images/hero/india-hero.svg"
   ],
   "features": {
+    "expenses": true,
     "schedule": true,
     "sightseeing": true,
     "quiz": true,
